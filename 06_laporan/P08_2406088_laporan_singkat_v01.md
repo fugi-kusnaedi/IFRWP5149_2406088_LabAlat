@@ -60,3 +60,15 @@ Sepuluh butir checklist diperiksa untuk kedua diagram dan dinyatakan terpenuhi:
 | `06_laporan/P08_2406088_laporan_singkat_v01.md` | OK |
 
 Catatan: berkas pembanding Lampiran tidak tersedia, sehingga pemeriksaan dilakukan terhadap Tabel 8.2 - 8.5 dan checklist Bagian C.4.
+
+## F. Catatan tinjauan jobsheet Pertemuan 8 (15-12-2026)
+
+Setelah jobsheet `1796171606Jobsheet Praktikum Pertemuan 8 (2).pdf` diperoleh, v01 LAB dan SIA diperiksa terhadap Tabel 8.2, 8.3, 8.4, 8.5, 9.5, Langkah 1-6, dan checklist C.4.
+
+| Kelas | Keputusan |
+|---|---|
+| LAB v01 | Sesuai: tiga class, atribut 3/2/2, method 5/2/1, status empat nilai, kondisi tiga nilai, association 1 - 0..*, composition 1 - 0..1, tanpa aggregation dan tanpa generalization class, package LabAlat, responsibility, nama berkas dan PNG lengkap |
+| SIA v01 | Sesuai Tabel 9.5: dua class, atribut dan method sesuai, association 1 - 0..*, package Akademik, responsibility, KHS bukan class, Kalender Akademik terbuka |
+| Usulan v02 | Tidak dipakai: penambahan atribut identitas, data pengajuan, dan nilai `Disetujui` bertentangan dengan Tabel 8.3, Tabel 8.2, dan checklist butir 2. Disimpan di luar folder unggahan untuk referensi |
+
+Kesimpulan: artefak pengumpulan sudah sesuai dengan instruksi jobsheet; revisi tambahan tidak diperlukan dan tidak dikumpulkan.

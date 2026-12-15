@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T00:00:00.000Z" agent="opencode" version="24.7.17">
+  <diagram id="lab-component" name="LAB Component Diagram">
+    <mxGraphModel dx="1400" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="P09_2406088_LAB_component_v01 - Component Diagram LAB (final)" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="20" width="1120" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg" value="" style="rounded=0;whiteSpace=wrap;html=1;container=1;collapsible=0;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="70" width="1280" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_tab" value="LabAlat" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#000000;fontStyle=1;fontSize=10;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="60" y="52" width="150" height="18" as="geometry" />
+        </mxCell>
+
+        <mxCell id="A" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Antarmuka Peminjaman&lt;/b&gt;&lt;br&gt;&lt;br&gt;Sumber: objek antarmuka&lt;br&gt;:Sistem Peminjaman&lt;br&gt;(sequence Pertemuan 7)&lt;br&gt;Membutuhkan:&lt;br&gt;Layanan Peminjaman&lt;br&gt;Alasan: titik masuk pemakai" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#000000;verticalAlign=top;align=center;spacingTop=8;spacingLeft=8;spacingRight=30;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="90" y="150" width="260" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Ai" value="" style="shape=component;html=1;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="A">
+          <mxGeometry x="226" y="8" width="24" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="B" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Peminjaman&lt;/b&gt;&lt;br&gt;&lt;br&gt;Isi class (Pertemuan 8):&lt;br&gt;Peminjaman&lt;br&gt;Pengembalian&lt;br&gt;Package: LabAlat&lt;br&gt;Menyediakan: Layanan Peminjaman&lt;br&gt;Membutuhkan: Layanan Peralatan&lt;br&gt;Alasan: Pengembalian satu kesatuan dengan Peminjaman" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#000000;verticalAlign=top;align=center;spacingTop=8;spacingLeft=8;spacingRight=30;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="540" y="150" width="280" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Bi" value="" style="shape=component;html=1;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="B">
+          <mxGeometry x="246" y="8" width="24" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="C" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Peralatan&lt;/b&gt;&lt;br&gt;&lt;br&gt;Isi class (Pertemuan 8):&lt;br&gt;Peralatan&lt;br&gt;Package: LabAlat&lt;br&gt;Menyediakan: Layanan Peralatan&lt;br&gt;Alasan: Peralatan mandiri di luar peminjaman" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#000000;verticalAlign=top;align=center;spacingTop=8;spacingLeft=8;spacingRight=30;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="150" width="260" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Ci" value="" style="shape=component;html=1;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="C">
+          <mxGeometry x="226" y="8" width="24" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ps" value="" style="shape=requiredInterface;flipH=1;html=1;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="434" y="234" width="16" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="pb" value="" style="ellipse;html=1;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="440" y="240" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pl" value="" style="endArrow=none;html=1;strokeColor=#000000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="250" as="sourcePoint" />
+            <mxPoint x="434" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pr" value="" style="endArrow=none;html=1;strokeColor=#000000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="250" as="sourcePoint" />
+            <mxPoint x="532" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pn" value="Layanan Peminjaman" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="196" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="po" value="ajukan()&lt;br&gt;prosesKeputusan()&lt;br&gt;catatPengembalian()" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="360" y="270" width="180" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="qs" value="" style="shape=requiredInterface;flipH=1;html=1;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="904" y="234" width="16" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="qb" value="" style="ellipse;html=1;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="910" y="240" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ql" value="" style="endArrow=none;html=1;strokeColor=#000000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="250" as="sourcePoint" />
+            <mxPoint x="904" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qr" value="" style="endArrow=none;html=1;strokeColor=#000000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="250" as="sourcePoint" />
+            <mxPoint x="1020" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qn" value="Layanan Peralatan" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="196" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qo" value="tambah()&lt;br&gt;ubah()&lt;br&gt;hapus()&lt;br&gt;periksaKetersediaan()&lt;br&gt;periksaKondisi()" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="830" y="270" width="180" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="port" value="" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="532" y="242" width="16" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dep1" value="&amp;lt;&amp;lt;dependency&amp;gt;&amp;gt;&lt;br&gt;alasan: antarmuka memakai layanan Peminjaman" style="html=1;dashed=1;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=8;align=center;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="370" as="sourcePoint" />
+            <mxPoint x="620" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="220" y="440" />
+              <mxPoint x="620" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep2" value="&amp;lt;&amp;lt;dependency&amp;gt;&amp;gt;&lt;br&gt;alasan: pengelola peminjaman memakai data Peralatan" style="html=1;dashed=1;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=8;align=center;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="370" as="sourcePoint" />
+            <mxPoint x="1140" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="740" y="440" />
+              <mxPoint x="1140" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="note" value="Catatan: hanya tiga komponen. Class dikelompokkan, bukan disalin satu per class. Bukti Pengajuan dan Laporan Peminjaman adalah dokumen keluaran, bukan komponen. Nama komponen dan interface adalah keputusan desain yang alasannya ditulis di logbook P09." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=8;fillColor=#F5F5F5;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="90" y="480" width="1220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Legenda: kotak berlabel &amp;lt;&amp;lt;component&amp;gt;&amp;gt; adalah komponen, lengkap dengan ikon di kanan atas, nama, dan isi atau sumber dokumennya. Bola adalah provided interface dan soket adalah required interface; nama interface pada pasangan ditulis sama persis. Kotak kecil pada batas komponen adalah port. Garis soket–bola adalah assembly connector. Garis putus-putus berlabel &amp;lt;&amp;lt;dependency&amp;gt;&amp;gt; mengarah dari komponen pemakai ke komponen penyedia." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=12;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=8;fillColor=#F5F5F5;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="650" width="1280" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
